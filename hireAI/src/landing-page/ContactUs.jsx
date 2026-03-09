@@ -3,10 +3,10 @@ export default function ContactUs() {
         <section id="contact" className="py-24 bg-white">
             <div className="max-w-3xl mx-auto px-6 lg:px-8 text-center">
                 <h2 className="text-3xl font-medium text-gray-900 tracking-tight sm:text-4xl mb-6">
-                    Ready to scale your career?
+                    Ready for your next adventure?
                 </h2>
                 <p className="text-lg text-gray-600 mb-10">
-                    Join thousands of applicants who are automating their job hunt and bypassing ATS filters with precision.
+                    Join thousands of travelers who are using AI to discover new destinations and generate perfect itineraries.
                 </p>
                 <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
                     <input

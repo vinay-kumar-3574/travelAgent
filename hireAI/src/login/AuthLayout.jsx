@@ -14,7 +14,7 @@ export default function AuthLayout({ children, title, subtitle, illustration }) 
                             <path d="M12 0H0V24H12C18.6274 24 24 18.6274 24 12C24 5.37258 18.6274 0 12 0Z" fill="#000000" />
                         </svg>
                         <span className="text-[20px] font-medium tracking-tight text-black">
-                            HireAI
+                            WanderAI
                         </span>
                     </Link>
 
@@ -28,11 +28,11 @@ export default function AuthLayout({ children, title, subtitle, illustration }) 
             {/* Right side: Illustration/Graphic Backdrop */}
             <div className="hidden lg:flex w-1/2 bg-[#FAFAF9] top-0 bottom-0 sticky h-screen items-center justify-center overflow-hidden border-l border-gray-100 p-12">
 
-                {/* Soft Background Gradients mirroring the Hero section */}
+                {/* Soft Background Gradients */}
                 <div className="absolute inset-0 z-0" style={{
                     backgroundImage: `
-            radial-gradient(circle at 40% 15%, rgba(255, 218, 195, 0.8) 0%, rgba(255, 255, 255, 0) 45%),
-            radial-gradient(circle at 65% 60%, rgba(251, 222, 233, 0.6) 0%, rgba(255, 255, 255, 0) 50%)
+            radial-gradient(circle at 40% 15%, rgba(135, 206, 250, 0.4) 0%, rgba(255, 255, 255, 0) 45%),
+            radial-gradient(circle at 65% 60%, rgba(144, 238, 144, 0.3) 0%, rgba(255, 255, 255, 0) 50%)
             `
                 }} />
 
@@ -43,9 +43,9 @@ export default function AuthLayout({ children, title, subtitle, illustration }) 
                             <path d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z" fill="#FEA945" />
                         </svg>
                     </div>
-                    <h2 className="text-2xl font-medium text-gray-900 mb-4 tracking-tight">{illustration?.title || "Tailor your resume instantly."}</h2>
+                    <h2 className="text-2xl font-medium text-gray-900 mb-4 tracking-tight">{illustration?.title || "Plan your dream trip instantly."}</h2>
                     <p className="text-gray-600 text-[15px] leading-relaxed">
-                        {illustration?.description || "Join thousands of applicants who are automating their job hunt and bypassing ATS filters with precision accuracy."}
+                        {illustration?.description || "Join thousands of travelers who are using AI to discover new destinations and create the perfect itineraries."}
                     </p>
                 </div>
 

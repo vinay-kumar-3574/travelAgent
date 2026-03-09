@@ -1,14 +1,17 @@
 import React from 'react';
 import { Sidebar, SidebarBody, SidebarLink, useSidebar } from '@/components/ui/sidebar';
-import { LayoutDashboard, FileText, Briefcase, Settings, TrendingUp } from 'lucide-react';
+import { LayoutDashboard, Map, Compass, Settings, TrendingUp, Building, Wallet, Coffee } from 'lucide-react';
 import { motion } from 'framer-motion';
 import { Link } from 'react-router-dom';
 
 export default function DashboardNavigation({ activeTab, setActiveTab, open, setOpen }) {
     const links = [
         { label: 'Dashboards', id: 'overview', icon: <LayoutDashboard className="h-5 w-5 shrink-0" /> },
-        { label: 'Resumes', id: 'resumes', icon: <FileText className="h-5 w-5 shrink-0" /> },
-        { label: 'Job Tracker', id: 'tracker', icon: <Briefcase className="h-5 w-5 shrink-0" /> },
+        { label: 'My Trips', id: 'trips', icon: <Map className="h-5 w-5 shrink-0" /> },
+        { label: 'Explore', id: 'explore', icon: <Compass className="h-5 w-5 shrink-0" /> },
+        { label: 'Hotels', id: 'hotels', icon: <Building className="h-5 w-5 shrink-0" /> },
+        { label: 'Local Food', id: 'food', icon: <Coffee className="h-5 w-5 shrink-0" /> },
+        { label: 'Budget Planner', id: 'budget', icon: <Wallet className="h-5 w-5 shrink-0" /> },
         { label: 'Account', id: 'account', icon: <Settings className="h-5 w-5 shrink-0" /> },
     ];
 
@@ -61,7 +64,7 @@ export const Logo = () => {
                 animate={{ opacity: 1 }}
                 className="font-semibold tracking-tight text-[18px] text-black whitespace-nowrap"
             >
-                HireAI
+                WanderAI
             </motion.span>
         </Link>
     );
@@ -108,7 +111,7 @@ const CurrentPlanWidget = ({ setActiveTab }) => {
                 <h4 className="text-[14px] font-semibold text-gray-900 mb-3">Free Plan</h4>
                 <div className="space-y-2 mb-4">
                     <div className="flex justify-between items-center text-[12px]">
-                        <span className="text-gray-500">Job extractions</span>
+                        <span className="text-gray-500">AI Itineraries</span>
                         <span className="font-semibold text-gray-900">0/15</span>
                     </div>
                     <div className="w-full bg-gray-100 h-1.5 rounded-full overflow-hidden">
@@ -116,8 +119,8 @@ const CurrentPlanWidget = ({ setActiveTab }) => {
                     </div>
 
                     <div className="flex justify-between items-center text-[12px] pt-2">
-                        <span className="text-gray-500">Tailored Resumes</span>
-                        <span className="font-semibold text-gray-900">0/5</span>
+                        <span className="text-gray-500">Saved Places</span>
+                        <span className="font-semibold text-gray-900">0/50</span>
                     </div>
                     <div className="w-full bg-gray-100 h-1.5 rounded-full overflow-hidden">
                         <div className="bg-black w-[5%] h-full rounded-full" />

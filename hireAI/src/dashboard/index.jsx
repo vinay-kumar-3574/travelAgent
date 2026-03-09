@@ -2,12 +2,15 @@ import React, { useState, useEffect } from 'react';
 import { useNavigate } from 'react-router-dom';
 import Header from './Header';
 import Overview from './Overview';
-import Resumes from './Resumes';
-import JobTracker from './JobTracker';
+import Trips from './Trips';
+import Explore from './Explore';
 import Account from './Account';
 import Upgrade from './Upgrade';
 import DashboardNavigation from './Sidebar';
 import { authAPI } from '../services/api';
+import Hotels from './Hotels';
+import Budget from './Budget';
+import LocalFood from './LocalFood';
 
 export default function DashboardLayout() {
     const [activeTab, setActiveTab] = useState('overview');
@@ -34,10 +37,16 @@ export default function DashboardLayout() {
         switch (activeTab) {
             case 'overview':
                 return <Overview />;
-            case 'resumes':
-                return <Resumes />;
-            case 'tracker':
-                return <JobTracker />;
+            case 'trips':
+                return <Trips />;
+            case 'explore':
+                return <Explore />;
+            case 'hotels':
+                return <Hotels />;
+            case 'budget':
+                return <Budget />;
+            case 'food':
+                return <LocalFood />;
             case 'account':
                 return <Account />;
             case 'upgrade':

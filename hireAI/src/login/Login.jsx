@@ -20,7 +20,7 @@ export default function Login() {
             toast.success(`Welcome back, ${data.user?.displayName || data.user?.firstName || 'User'}! 🎉`, {
                 duration: 3000,
             });
-            setTimeout(() => navigate('/dashboard'), 800);
+            setTimeout(() => navigate('/plan'), 800);
         } catch (err) {
             const message =
                 err.response?.data?.error ||
@@ -45,8 +45,8 @@ export default function Login() {
             title="Welcome back"
             subtitle="Enter your credentials to access your account."
             illustration={{
-                title: "Analyze Jobs Faster.",
-                description: "HireAI's Chrome extension reads job descriptions directly from the webpage. No manual copy-pasting required."
+                title: "Plan your trip smarter.",
+                description: "WanderAI creates personalized itineraries, recommends hidden gems, and keeps all your travel plans in one place."
             }}
         >
             <div className="space-y-6">

@@ -21,7 +21,7 @@ export default function Signup() {
             toast.success(`Account created! Welcome, ${data.user?.displayName || fullName}! 🚀`, {
                 duration: 3500,
             });
-            setTimeout(() => navigate('/dashboard'), 800);
+            setTimeout(() => navigate('/plan'), 800);
         } catch (err) {
             const message =
                 err.response?.data?.error ||
@@ -44,10 +44,10 @@ export default function Signup() {
     return (
         <AuthLayout
             title="Create an account"
-            subtitle="Join HireAI and generate perfect resumes in seconds."
+            subtitle="Join WanderAI and plan your dream trips in seconds."
             illustration={{
-                title: "Match ATS Systems.",
-                description: "Our engine deeply analyzes your skills against the job description to maximize your application score."
+                title: "Explore the world.",
+                description: "Our AI completely transforms the way you discover destinations, suggesting spots you'd otherwise miss."
             }}
         >
             <div className="space-y-6">

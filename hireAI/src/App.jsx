@@ -4,6 +4,7 @@ import LandingPage from './landing-page';
 import Login from './login/Login';
 import Signup from './login/Signup';
 import DashboardLayout from './dashboard';
+import TripPlanner from './setup/TripPlanner';
 
 function App() {
   return (
@@ -44,6 +45,7 @@ function App() {
         <Route path="/" element={<LandingPage />} />
         <Route path="/login" element={<Login />} />
         <Route path="/signup" element={<Signup />} />
+        <Route path="/plan" element={<TripPlanner />} />
         <Route path="/dashboard" element={<DashboardLayout />} />
       </Routes>
     </>

@@ -20,8 +20,8 @@ router.get(
         failureRedirect: `${process.env.CLIENT_URL || 'http://localhost:5173'}/login?error=google_failed`,
     }),
     (req, res) => {
-        // Successful Google auth → redirect to dashboard
-        res.redirect(`${process.env.CLIENT_URL || 'http://localhost:5173'}/dashboard`);
+        // Successful Google auth → redirect to plan
+        res.redirect(`${process.env.CLIENT_URL || 'http://localhost:5173'}/plan`);
     }
 );
 

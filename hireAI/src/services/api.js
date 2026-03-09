@@ -54,54 +54,27 @@ export const authAPI = {
     },
 };
 
-/**
- * Resume API service
- */
-export const resumeAPI = {
-    /**
-     * Upload a resume file (PDF/DOCX) with a name
-     */
-    upload: async ({ file, resumeName }) => {
-        const formData = new FormData();
-        formData.append('resumeFile', file);
-        formData.append('resumeName', resumeName);
-
-        const response = await api.post('/api/resumes/upload', formData, {
-            headers: { 'Content-Type': 'multipart/form-data' },
-        });
+export const tripsAPI = {
+    createTrip: async (tripData) => {
+        const response = await api.post('/api/trips', tripData);
         return response.data;
     },
-
-    /**
-     * Get all resumes for the logged-in user
-     */
-    getAll: async () => {
-        const response = await api.get('/api/resumes');
+    getUserTrips: async () => {
+        const response = await api.get('/api/trips');
         return response.data;
     },
-
-    /**
-     * Get a single resume by ID
-     */
-    getById: async (id) => {
-        const response = await api.get(`/api/resumes/${id}`);
+    getTripById: async (id) => {
+        const response = await api.get(`/api/trips/${id}`);
         return response.data;
     },
-
-    /**
-     * Delete a resume by ID
-     */
-    delete: async (id) => {
-        const response = await api.delete(`/api/resumes/${id}`);
+    updateTrip: async (id, tripData) => {
+        const response = await api.put(`/api/trips/${id}`, tripData);
         return response.data;
     },
-
-    /**
-     * Get the download/preview URL for a resume
-     */
-    getDownloadUrl: (id) => {
-        return `${API_BASE_URL}/api/resumes/${id}/download`;
-    },
+    deleteTrip: async (id) => {
+        const response = await api.delete(`/api/trips/${id}`);
+        return response.data;
+    }
 };
 
 export default api;

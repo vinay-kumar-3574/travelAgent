@@ -11,8 +11,7 @@ require('./config/firebase');
 require('./config/passport');
 
 const authRoutes = require('./routes/auth');
-const resumeRoutes = require('./routes/resume');
-const extensionRoutes = require('./routes/extension');
+const tripRoutes = require('./routes/trips');
 
 const app = express();
 
@@ -21,13 +20,12 @@ app.use(cors({
     origin: function (origin, callback) {
         const allowedOrigins = [
             process.env.CLIENT_URL || 'http://localhost:5173',
-            'http://localhost:5173',
-            'chrome-extension://', // Allow any Chrome extension
+            'http://localhost:5173'
         ];
-        // Allow requests with no origin (e.g., Chrome extensions, mobile apps)
+
         if (!origin) return callback(null, true);
-        // Check if origin is allowed or is a Chrome extension
-        if (allowedOrigins.some(allowed => origin.startsWith(allowed)) || origin.startsWith('chrome-extension://')) {
+
+        if (allowedOrigins.some(allowed => origin.startsWith(allowed))) {
             return callback(null, true);
         }
         callback(new Error('Not allowed by CORS'));
@@ -51,8 +49,7 @@ app.use(passport.session());
 
 // Routes
 app.use('/auth', authRoutes);
-app.use('/api/resumes', resumeRoutes);
-app.use('/api/extension', extensionRoutes);
+app.use('/api/trips', tripRoutes);
 
 app.get('/', (req, res) => {
     res.send('API is running.');

@@ -24,23 +24,23 @@ export default function Overview() {
     const getCardsContent = () => {
         if (selectedPeriod === "Weekly") {
             return [
-                { id: "w1", title: "All Time", value: "0", desc: "Total applications" },
-                { id: "w2", title: "Weekly", value: "0", desc: "Applications this week" },
-                { id: "w3", title: "Today", value: "0", desc: "Applications today" },
+                { id: "w1", title: "All Time", value: "0", desc: "Total trips planned" },
+                { id: "w2", title: "Weekly", value: "0", desc: "Trips this week" },
+                { id: "w3", title: "Today", value: "0", desc: "Trips today" },
             ];
         }
         if (selectedPeriod === "All Time") {
             return [
-                { id: "a1", title: "All Time", value: "0", desc: "Total applications" },
-                { id: "a2", title: "This Year", value: "0", desc: "Applications this year" },
-                { id: "a3", title: "This Month", value: "0", desc: "Applications this month" },
+                { id: "a1", title: "All Time", value: "0", desc: "Total trips planned" },
+                { id: "a2", title: "This Year", value: "0", desc: "Trips this year" },
+                { id: "a3", title: "This Month", value: "0", desc: "Trips this month" },
             ];
         }
         // Default (Monthly)
         return [
-            { id: "m1", title: "All Time", value: "0", desc: "Total applications" },
-            { id: "m2", title: "Monthly", value: "0", desc: "Applications in last 30 days" },
-            { id: "m3", title: "Last 7 Days", value: "0", desc: "Applications in last 7 days" },
+            { id: "m1", title: "All Time", value: "0", desc: "Total trips planned" },
+            { id: "m2", title: "Monthly", value: "0", desc: "Trips in last 30 days" },
+            { id: "m3", title: "Last 7 Days", value: "0", desc: "Trips in last 7 days" },
         ];
     };
 
@@ -128,8 +128,8 @@ export default function Overview() {
 
             {/* Trends Graph Placeholder */}
             <div className="bg-white border border-gray-100 rounded-2xl shadow-sm p-8 min-h-[350px] flex flex-col relative z-0">
-                <h2 className="text-[20px] font-bold text-gray-900 mb-1">Application Trends</h2>
-                <p className="text-gray-500 text-sm mb-12">Track the number of jobs viewed and jobs applied over time</p>
+                <h2 className="text-[20px] font-bold text-gray-900 mb-1">Travel Trends</h2>
+                <p className="text-gray-500 text-sm mb-12">Track the number of trips planned and places explored over time</p>
 
                 {/* Empty State */}
                 <div className="absolute inset-0 flex flex-col items-center justify-center pointer-events-none mt-12 opacity-40">
@@ -140,7 +140,7 @@ export default function Overview() {
                         <line x1="16" y1="17" x2="8" y2="17"></line>
                         <polyline points="10 9 9 9 8 9"></polyline>
                     </svg>
-                    <span className="text-gray-500 font-medium">No application data yet</span>
+                    <span className="text-gray-500 font-medium">No travel data yet</span>
                 </div>
             </div>
 
